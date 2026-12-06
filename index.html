@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Student Grading System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 id="animated-title">Student Grading System</h1>
+        <div id="live-clock"></div>
+    </header>
+
+    <main>
+        <form id="student-form">
+            <input type="text" id="name" placeholder="Student name" required>
+            <input type="text" id="regNo" placeholder="Registration number" required>
+            <input type="number" id="cat" placeholder="CAT marks (0-30)" step="any" required>
+            <input type="number" id="exam" placeholder="Exam marks (0-70)" step="any" required>
+            <button type="submit">Add Student</button>
+        </form>
+
+        <div id="error-message"></div>
+
+        <div class="stats">
+            <div>Class Average: <strong id="class-avg">0</strong></div>
+            <div>Passes: <strong id="pass-count">0</strong></div>
+            <div>Fails: <strong id="fail-count">0</strong></div>
+        </div>
+
+        <button id="sort-button">Sort by Total (High to Low)</button>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Reg No</th>
+                    <th>Accademic Year</th>
+                    <th>CAT</th>
+                    <th>Exam</th>
+                    <th>Total</th>
+                    <th>Grade</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="table-body"></tbody>
+        </table>
+    </main>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
